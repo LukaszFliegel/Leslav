@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="EnemySkeletonDefinition" load_steps=2 format=3 uid="uid://bvgyuavlferku"]
+
+[ext_resource type="Script" uid="uid://cwqj46m5c6vg8" path="res://scripts/characters/EnemySkeletonDefinition.cs" id="1_ww6gx"]
+
+[resource]
+script = ExtResource("1_ww6gx")
+InternalId = ""
+DisplayName = "Skeleton"
+Size = 2
+CreatureType = "Humanoid"
+Alignment = 9
+ArmorClass = 10
+MaxHitPoints = 5
+HitDiceFormula = "1d8"
+WalkSpeed = 6.0
+Strength = 10
+Dexterity = 16
+Constitution = 15
+Intelligence = 6
+Wisdom = 8
+Charisma = 5
+ChallengeRating = 0.25
+DamageVulnerabilities = Array[String]([])
+DamageResistances = Array[String]([])
+DamageImmunities = Array[String]([])
+ConditionImmunities = Array[String]([])
+PassivePerception = 10
+DarkvisionRange = 0
+Languages = Array[String]([])
+Gear = Array[String]([])
+Traits = Array[String]([])
+Actions = Array[String]([])
+Reactions = Array[String]([])
+metadata/_custom_type_script = "uid://cwqj46m5c6vg8"

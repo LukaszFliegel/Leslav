@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bh6krej82juyl"]
+
+[ext_resource type="Texture2D" uid="uid://spwx7lftf8f2" path="res://models/enemies/skeleton/skeleton_texture.png" id="1_h6s4k"]
+
+[resource]
+albedo_texture = ExtResource("1_h6s4k")
+clearcoat = 0.0
+anisotropy = -1.0

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bxwbocdfi14i3"]
+
+[ext_resource type="Texture2D" uid="uid://ck52l64ubgekh" path="res://models/characters/fighter/fighter_texture.png" id="1_t0b8v"]
+
+[resource]
+albedo_texture = ExtResource("1_t0b8v")
+clearcoat = 0.0
+anisotropy = -1.0
